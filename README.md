@@ -1,4 +1,4 @@
-# Student Management System (C++)
+# Student Management System (C++)..
 
 I am thrilled to share my very first C++ project! As I transition from a Frontend development background, I am embarking on a new journey to master C++ and systems programming. I am fully committed to improving my skills and evolving into a proficient C++ developer.
 
